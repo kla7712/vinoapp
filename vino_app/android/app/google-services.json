@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "971905656484",
+    "project_id": "vinoteca-ea32a",
+    "storage_bucket": "vinoteca-ea32a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971905656484:android:36d53db0ad7bb694002831",
+        "android_client_info": {
+          "package_name": "com.vinoapp.vino_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAu-pbM5uNscohnsxUZ2lbVnY2YArKj7EM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
